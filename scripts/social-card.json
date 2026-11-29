@@ -1,0 +1,19 @@
+{
+  "slug": "recarganet-rd",
+  "name": "RecargaNet RD",
+  "headline": "Recargas prepago.\nInformación y simulación.",
+  "subtitle": "República Dominicana · Sin compras",
+  "bg": "#173b60",
+  "accent": "#91d9ff",
+  "mark": "RN",
+  "public": ".",
+  "image": "social-card.png",
+  "pages": [
+    "index.html",
+    "de/index.html",
+    "en/index.html",
+    "fr/index.html",
+    "ht/index.html",
+    "pt/index.html"
+  ]
+}
